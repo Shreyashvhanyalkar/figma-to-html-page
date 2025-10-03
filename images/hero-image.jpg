@@ -1,0 +1,6 @@
+<!-- This would normally be a binary image file, but for this implementation I'm creating a placeholder SVG -->
+<svg width="400" height="500" viewBox="0 0 400 500" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="500" fill="#f0f0f0"/>
+  <text x="200" y="250" font-family="Arial" font-size="20" text-anchor="middle">Hero Image Placeholder</text>
+  <text x="200" y="280" font-family="Arial" font-size="16" text-anchor="middle">(Professional woman with books)</text>
+</svg>
